@@ -12,18 +12,21 @@ botonCalcular.addEventListener("click", (e) => {
   let Operacion = parseInt(inputOperacion.value);
   let Resultado;
 
-  switch (Operacion) {
-    case 1:
-      Resultado = Numero1 + Numero2;
-      break;
-    case 2:
-      Resultado = Numero1 - Numero2;
-      break;
-    case 3:
-      Resultado = Numero1 * Numero2;
-      break;
-    case 4:
-      Resultado = Numero1 / Numero2;
-      break;
-  }
+switch (Operacion) {
+  case 1:
+    Resultado = Numero1 + Numero2;
+    break;
+  case 2:
+    Resultado = Numero1 - Numero2;
+    break;
+  case 3:
+    Resultado = Numero1 * Numero2;
+    break;
+  case 4:
+    Resultado = Numero1 / Numero2;
+    break;
+}
+
+outputResultado.value = Resultado;
+
 });
